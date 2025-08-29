@@ -18,4 +18,4 @@ The clone website aims to faithfully reproduce the design of the original Usabil
 ## Demo
 For a live demo, check out this link 🔗: https://modern-clone-web.vercel.app
 
-![image](https://github.com/fahadshahbaz/Modern-clone-web/assets/139986354/cfd75023-c239-4a16-a3ca-6203b50145bf)
+![image](https://anshikapal246.github.io/Modern-clone-web-main/)
